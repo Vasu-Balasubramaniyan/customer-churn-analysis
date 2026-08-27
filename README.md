@@ -1,10 +1,10 @@
-# Customer Churn Analysis — Telco Dataset
+# Customer Churn Analysis - Telco Dataset
 
 ## 📊 Project Overview
 An end-to-end data analysis and machine learning project examining why 
 customers cancel their telecom service. Used Python (Pandas, Seaborn, 
 Scikit-learn) to clean data, explore churn patterns, and build a predictive 
-model that identifies at-risk customers before they leave.
+model that identifies at risk customers before they leave.
 
 ## 🎯 Business Problem
 The company wants to understand which customers are most likely to churn 
@@ -12,14 +12,14 @@ and why, so it can proactively target retention efforts (discounts,
 outreach, service improvements) instead of losing customers with no warning.
 
 ## 🛠️ Tools Used
-- **Python** (Pandas, NumPy) — data cleaning and manipulation
-- **Matplotlib & Seaborn** — exploratory data visualization
-- **Scikit-learn** — logistic regression predictive model
-- **Google Colab** — development environment
+- **Python** (Pandas, NumPy) - data cleaning and manipulation
+- **Matplotlib & Seaborn** - exploratory data visualization
+- **Scikit-learn** - logistic regression predictive model
+- **Google Colab** - development environment
 - **Dataset:** Telco Customer Churn (7,043 customers, 21 features)
 
 ## 🧹 Data Cleaning Process
-- Converted `TotalCharges` from text to numeric — 11 rows failed conversion, 
+- Converted `TotalCharges` from text to numeric - 11 rows failed conversion, 
   all belonging to customers with `tenure = 0` (brand new customers with no 
   billing history yet)
 - Filled these 11 missing values with 0, since they legitimately had no 
@@ -37,7 +37,7 @@ outreach, service improvements) instead of losing customers with no warning.
 | One year | 11.3% |
 | Two year | 2.8% |
 
-Month-to-month customers churn **15x more** than two-year contract customers.
+Month-to-month customers churn **15x more** than two year contract customers.
 
 **2. Payment method strongly correlates with churn**
 | Payment Method | Churn Rate |
@@ -56,24 +56,24 @@ Median monthly charge for churned customers (~$80) is notably higher than
 for retained customers (~$65), suggesting price sensitivity plays a role.
 
 **5. Fiber optic internet customers churn more**
-Confirmed by both EDA and the predictive model — likely linked to higher 
+Confirmed by both EDA and the predictive model likely linked to higher 
 cost or service satisfaction issues, worth further investigation.
 
 ## 🤖 Predictive Model
 Built a Logistic Regression model to predict churn:
 - **Accuracy:** 82.2%
-- **Recall (Churn class):** 60% — the model correctly identifies 6 out of 
+- **Recall (Churn class):** 60% - the model correctly identifies 6 out of 
   10 customers who will actually churn
 - **Precision (Churn class):** 69%
 
 **Top features increasing churn risk:** Fiber optic internet, Electronic 
 check payment, Paperless billing
-**Top features reducing churn risk:** Two-year contract, One-year contract, 
+**Top features reducing churn risk:** Two year contract, One year contract, 
 Online Security, Tech Support
 
 **Note:** Tenure showed a strong relationship with churn during exploratory 
 analysis, but had a smaller model coefficient due to unstandardized feature 
-scales — a good candidate for feature scaling in a future iteration.
+scales a good candidate for feature scaling in a future iteration.
 
 ## 💡 Recommendations
 - Incentivize month-to-month customers to switch to annual contracts 
@@ -82,7 +82,7 @@ scales — a good candidate for feature scaling in a future iteration.
 - Encourage automatic payment methods (bank transfer/credit card) over 
   electronic check, possibly through small incentives
 - Proactively reach out to customers within their first 2-3 months, since 
-  this is the highest-risk window for churn
+  this is the highest risk window for churn
 - Promote add-on services like Online Security and Tech Support, which 
   correlate with higher retention
 
@@ -120,5 +120,5 @@ scales — a good candidate for feature scaling in a future iteration.
 ## 🚀 How to Reproduce
 1. Download the dataset from Kaggle ("Telco Customer Churn" by blastchar)
 2. Open `notebooks/churn_analysis.ipynb` in Google Colab or Jupyter
-3. Run all cells in order — data cleaning, EDA, and model training are 
+3. Run all cells in order - data cleaning, EDA, and model training are 
    fully documented with comments
