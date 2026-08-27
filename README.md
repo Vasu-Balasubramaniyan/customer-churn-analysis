@@ -52,8 +52,8 @@ New customers (low tenure) churn at a much higher rate than long-tenured
 customers, with risk dropping steadily the longer someone stays.
 
 **4. Churned customers pay higher average monthly charges**
-Median monthly charge for churned customers (~$80) is notably higher than 
-for retained customers (~$65), suggesting price sensitivity plays a role.
+Median monthly charge for churned customers ($80) is notably higher than 
+for retained customers ($65), suggesting price sensitivity plays a role.
 
 **5. Fiber optic internet customers churn more**
 Confirmed by both EDA and the predictive model likely linked to higher 
